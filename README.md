@@ -100,7 +100,7 @@ Building scalable web applications with modern technologies 🚀
 
 # 🚀 Featured Projects
 
-## 🔗 QuickLink SaaS — URL Shortener & Analytics
+## 🔗 QuickLink SaaS — Link Management & Analytics Platform
 
 **Tech Stack**
 
